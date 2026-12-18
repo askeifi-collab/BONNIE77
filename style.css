@@ -541,10 +541,16 @@ html{
 }
 
 .about-cards {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 750px;
+    margin: auto;
+}
+@media (max-width: 600px) {
+    .about-cards {
+        grid-template-columns: 1fr;
+    }
 }
 
 .about-card {
